@@ -13,18 +13,21 @@
          shortcut for -family mpls.
 ![](https://image.ibb.co/cLQVjp/IMG_20180912_WA0004_2.jpg)
      
-### O    
-shortcut for -family link.![](https://image.ibb.co/kc4hfU/IMG_20180912_WA0004_3.jpg)
+###O
+    
+
+Shortcut for -family link.![](https://image.ibb.co/kc4hfU/IMG_20180912_WA0004_3.jpg)
 
 ###0
 
-      output each record on a single line, replacing line feeds with the '\' character. This is convenient when you want
+
+ Output each record on a single line, replacing line feeds with the '\' character. This is convenient when you want
               to count records with wc(1) or to grep(1) the output.
 ![](https://image.ibb.co/itROn9/IMG_20180912_WA0004_2.jpg)
 
 ###r
 
-  use the system's name resolver to print DNS names instead        
+  Use the system's name resolver to print DNS names instead        
 			      of host addresses.
 ![](https://image.ibb.co/cYxA0U/IMG_20180912_WA0003_2.jpg)
 
